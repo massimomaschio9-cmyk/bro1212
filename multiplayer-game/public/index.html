@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='it'>
+<head>
+<meta charset='UTF-8'>
+<title>Multiplayer Game</title>
+<script src='/socket.io/socket.io.js'></script>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<div id='lobby'>
+<h2>Lobby Multiplayer</h2>
+<input id='nameInput' placeholder='Il tuo nome'>
+<button id='createBtn'>Crea Stanza</button>
+<input id='roomInput' placeholder='Codice stanza'>
+<button id='joinBtn'>Entra Stanza</button>
+<div id='users'></div>
+<button id='startBtn' style='display:none;'>▶️ START PARTITA</button>
+</div>
+<div id='game' style='display:none;'>
+<canvas id='gameCanvas' width='800' height='600'></canvas>
+</div>
+<script src='socket.js'></script>
+<script src='game.js'></script>
+</body>
+</html>

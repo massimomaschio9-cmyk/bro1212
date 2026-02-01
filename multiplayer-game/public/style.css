@@ -1,0 +1,4 @@
+body{margin:0;background:#111;color:white;font-family:Arial;}
+#lobby,#game{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;}
+#lobby input,button{display:block;margin:5px auto;padding:10px;}
+canvas{background:#000;display:block;margin:auto;}
